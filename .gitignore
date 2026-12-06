@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.pytest_cache/
+# Do not publish original assessment inputs or local re-run output.
+data/
+Requested/
+reproduced/
+*.zip
+train-test.csv
+train_test.csv
+validation.csv
+validation-predictions-template.csv
+validation_predictions_template.csv
+december-chart-inputs.csv
+december_chart_inputs.csv

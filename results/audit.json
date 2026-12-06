@@ -1,0 +1,75 @@
+{
+  "files_sha256": {
+    "train_test": "892980fd20bac7ac0ca4ec31d3981fca48d52dec88e4f02642ab955f1efb40fe",
+    "validation": "f6cdc7c367b397b90b319fc7ad30fd0e1893fd6a714816dda54c303b0fe71151",
+    "validation_predictions_template": "79de15adabcf807b8636b9b47ebe964d451fbcb343056c44a2c4b54a219891c6",
+    "december_chart_inputs": "d4a0cba969e315eae3c967268914960547dc6589568e07bf6182551bdc267e6e"
+  },
+  "development": {
+    "rows": 48000,
+    "date_min": "2025-01-01",
+    "date_max": "2025-10-31",
+    "duplicate_ids": 0,
+    "duplicate_features": 0,
+    "missing_weight": 300,
+    "nonpositive_weight": 292,
+    "missing_market": 374,
+    "distinct_lanes": 4014,
+    "cities": 64,
+    "equipment": {
+      "Dry Van": 27202,
+      "Reefer": 12045,
+      "Flatbed": 8753
+    }
+  },
+  "unlabelled": {
+    "rows": 12000,
+    "date_min": "2025-11-01",
+    "date_max": "2025-12-31",
+    "duplicate_ids": 0,
+    "duplicate_features": 0,
+    "missing_weight": 165,
+    "nonpositive_weight": 145,
+    "missing_market": 249,
+    "distinct_lanes": 4214,
+    "cities": 72,
+    "equipment": {
+      "Dry Van": 6780,
+      "Reefer": 3051,
+      "Flatbed": 2169
+    }
+  },
+  "unseen_city_loads": 1447,
+  "unseen_lane_loads": 1461,
+  "new_cities": [
+    "Allentown",
+    "Charlotte",
+    "Chicago",
+    "Jackson",
+    "Knoxville",
+    "Laredo",
+    "Norfolk",
+    "San Diego"
+  ],
+  "winner": "Blended RPM",
+  "holdout": {
+    "train": 38477,
+    "test": 9523,
+    "blocked_cities": [
+      "Albany",
+      "Birmingham",
+      "Dallas",
+      "Greensboro",
+      "Lexington",
+      "Mobile",
+      "Providence",
+      "Shreveport"
+    ],
+    "stress_train": 29402,
+    "mae_gain_ci95": [
+      117.52136899937236,
+      128.37553816840557
+    ],
+    "top_1pct_abs_error_share_pct": 48.98224288407933
+  }
+}
